@@ -1,0 +1,19 @@
+WEB DA CASA DA CULTURA DE A CANIZA
+
+Contido
+- Páxinas HTML e recursos dentro das carpetas principais.
+- A portada destaca as actividades habituais e a axenda.
+- A páxina actividades-habituais.html recolle os cursos e obradoiros do curso 2026/27.
+- A carpeta edicion contén o xerador e os ficheiros de datos editables.
+
+Para abrir
+1. Descomprime o ZIP.
+2. Abre index.html nun navegador.
+
+Para actualizar os contidos
+1. Instala Python 3.
+2. Edita os ficheiros JSON de edicion/contidos.
+3. Desde a carpeta descomprimida, executa: python3 edicion/xerar.py --saida .
+4. Volve empaquetar os ficheiros da carpeta para distribuír a versión actualizada.
+
+Os horarios das actividades corresponden á programación municipal publicada para o curso 2026/27. Confirma os cambios e as prazas coa Biblioteca Municipal ou coa persoa responsable de cada actividade.
